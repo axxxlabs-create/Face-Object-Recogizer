@@ -1,0 +1,6 @@
+Selected backend suite: 106 test executions passed (includes repeated imported test classes).
+Command: python -m unittest test_scan_failures test_cleanup test_concurrency test_diagnostics test_reset test_object_reviews test_provider_upgrade test_photo_reviews test_package
+Initial run: two failures from an outdated About-page version assertion; updated assertion to use CLI version and reran successfully.
+Focused run: 9 tests passed (new scan failures, diagnostics, About).
+All five existing JavaScript simulation scripts passed; Python, JavaScript and Bash syntax checks passed.
+One SQLite connection ResourceWarning remained in the selected suite. Native Termux/Ubuntu installation, actual recognition inference, live providers and browser rendering were not tested.

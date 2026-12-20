@@ -1,0 +1,2 @@
+People Organizer 1.10.11
+Focused regression and media repair tests passed; see TEST-RESULTS-1.10.11.txt. Unsigned local packages; native device installation not tested. No model weights bundled.

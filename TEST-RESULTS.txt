@@ -1,0 +1,11 @@
+People Organizer 1.9.1 — Saved model paths and training defaults
+
+Backend suite: 147 test executions passed (31.649 seconds).
+Command: OPENBLAS_NUM_THREADS=1 python -m unittest -q test_organizer test_files test_sources test_concurrency test_cleanup test_research test_provenance test_reset test_objects test_training test_training_defaults
+Includes repeated inherited tests and mocked detector responses. One pre-existing unclosed-connection ResourceWarning remains. The initial reset-message assertion failure was corrected by reporting photo/object scans and training jobs separately; all reset guards remain enabled.
+
+Training: 5 new tests and 7 existing training tests passed. New coverage includes demo generation, fit, held-out evaluation, export, activation restriction, persistence of model paths and validated import settings, authorization not saved, empty/missing import folders, no-reviewed-sample exports, storage and cancellation safeguards. Demo is 20 generated images; 12 train, 4 validation, 4 reserved test. Synthetic test results do not measure real-world accuracy.
+
+JavaScript syntax, Python compilation, Bash syntax and 8 simulated Web Share cases passed. ZIP integrity checked.
+
+User supplied device log confirms NanoDet and YOLOX-S completed blank-fixture inference on Termux in v1.9.0. This release does not alter those models or the existing face engines. Android browser rendering and live external downloads were not tested for this release. No model weights or external dataset images bundled. No new pip dependencies.

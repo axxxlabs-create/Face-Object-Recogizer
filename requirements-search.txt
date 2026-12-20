@@ -1,0 +1,2 @@
+# Optional web provenance dependency; install separately.
+PicImageSearch==3.12.11

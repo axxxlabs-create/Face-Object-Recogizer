@@ -1,0 +1,6 @@
+People Organizer 1.10.11
+Executed in Linux build environment, Python with Pillow 12.3.0 and OpenCV 4.13.0.
+python -m unittest test_scan_failures test_cleanup test_files test_reset -q: 76 tests passed (initial implementation).
+python -m unittest test_media_repair test_package -q: 13 tests passed.
+Real synthetic AVIF FFmpeg decode passed; Pillow HEIF plugin unavailable in build environment. HEIC actual decode not tested.
+JavaScript syntax check passed. Native Android rendering, native Debian/Termux package installation, full regression and original user images not tested.

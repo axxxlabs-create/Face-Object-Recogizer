@@ -1,0 +1,31 @@
+/usr/lib/python3.13/enum.py:312: ResourceWarning: unclosed file <_io.FileIO name='/tmp/tmpsgk11xpa/db.sqlite.diagnostics.log' mode='ab' closefd=True>
+  or not issubclass(enum_class, Flag)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/enum.py:312: ResourceWarning: unclosed file <_io.FileIO name='/tmp/tmpfm_n9u8o/db.sqlite.diagnostics.log' mode='ab' closefd=True>
+  or not issubclass(enum_class, Flag)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/enum.py:312: ResourceWarning: unclosed file <_io.FileIO name='/tmp/tmpaivtbbps/db.sqlite.diagnostics.log' mode='ab' closefd=True>
+  or not issubclass(enum_class, Flag)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/enum.py:312: ResourceWarning: unclosed file <_io.FileIO name='/tmp/tmprf745j45/db.sqlite.diagnostics.log' mode='ab' closefd=True>
+  or not issubclass(enum_class, Flag)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/PeopleOrganizer-1.10.4/organizer.py:210: ResourceWarning: unclosed file <_io.FileIO name='/tmp/tmpml75yxt9/db.sqlite.diagnostics.log' mode='ab' closefd=True>
+  return [dict(r) for r in c.execute('''SELECT p.id,p.name,p.hidden,COUNT(f.id) count,COUNT(DISTINCT f.photo_id) photos,
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/PeopleOrganizer-1.10.4/organizer.py:210: ResourceWarning: unclosed file <_io.FileIO name='/tmp/tmpxq5e_pzh/db.sqlite.diagnostics.log' mode='ab' closefd=True>
+  return [dict(r) for r in c.execute('''SELECT p.id,p.name,p.hidden,COUNT(f.id) count,COUNT(DISTINCT f.photo_id) photos,
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/PeopleOrganizer-1.10.4/organizer.py:210: ResourceWarning: unclosed file <_io.FileIO name='/tmp/tmpv0o8306v/db.sqlite.diagnostics.log' mode='ab' closefd=True>
+  return [dict(r) for r in c.execute('''SELECT p.id,p.name,p.hidden,COUNT(f.id) count,COUNT(DISTINCT f.photo_id) photos,
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/PeopleOrganizer-1.10.4/organizer.py:210: ResourceWarning: unclosed file <_io.FileIO name='/tmp/tmptpb6t_mn/db.sqlite.diagnostics.log' mode='ab' closefd=True>
+  return [dict(r) for r in c.execute('''SELECT p.id,p.name,p.hidden,COUNT(f.id) count,COUNT(DISTINCT f.photo_id) photos,
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/PeopleOrganizer-1.10.4/organizer.py:210: ResourceWarning: unclosed file <_io.FileIO name='/tmp/tmpdzeq8il0/db.sqlite.diagnostics.log' mode='ab' closefd=True>
+  return [dict(r) for r in c.execute('''SELECT p.id,p.name,p.hidden,COUNT(f.id) count,COUNT(DISTINCT f.photo_id) photos,
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+----------------------------------------------------------------------
+Ran 61 tests in 18.122s
+
+OK

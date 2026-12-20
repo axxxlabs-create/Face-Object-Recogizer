@@ -1,0 +1,3 @@
+People Organizer 1.10.8 — Object review
+37 selected unittest executions passed, including 8 new object review tests and existing object, photo review, group review and package CLI tests. Some inherited group review tests run twice. Synthetic detections only; no live model inference or Android browser testing.
+Object review UI simulation, annotation geometry, review count, candidate filter/CSV and Web Share simulations passed. Python, JavaScript and Bash syntax checks passed. Existing diagnostic log file ResourceWarnings observed. Full regression suite not run.

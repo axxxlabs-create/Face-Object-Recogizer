@@ -1,0 +1,7 @@
+People Organizer 1.10.10
+Focused regression run: 51/51 passed (scanner, cleanup, concurrency, organizer, CLI).
+Final focused run: 39/39 passed (failure cache, provider management, diagnostics; overlaps first run).
+All Python files compiled. All static JS files passed node --check.
+Five existing JS simulation scripts passed (annotations, candidate UI, object review, review counts, Web Share).
+Broad backend run timed out after 120 seconds; no complete full-suite result.
+Tests use synthetic local images and mocked provider responses. Native Android rendering, native package installation and live provider connections not tested.

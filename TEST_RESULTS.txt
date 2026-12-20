@@ -1,0 +1,4 @@
+People Organizer 1.9.4 — About page verification
+PASS: 17 test_organizer backend tests, including new About page authorization, developer details, mailto link, version, navigation and guide links, existing login protections and training guide access.
+PASS: Python source syntax, JavaScript syntax, Bash syntax and internal documentation link checks.
+The full cross-module regression suite was not rerun for this documentation/navigation update. Android rendering and external mail client launching were not tested. No model or database changes made. Prior release verification is historical, not current-release test coverage.

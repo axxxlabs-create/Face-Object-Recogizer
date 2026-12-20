@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>About | People Organizer</title>
+<link rel="stylesheet" href="/training-guide.css">
+</head>
+<body>
+<header class="guide-header" id="top">
+<p class="guide-kicker">People Organizer · Version 1.10.11</p>
+<h1>About People Organizer</h1>
+<p>Local photo organization, recognition and training tools.</p>
+<a class="back" href="/">← Return to People Organizer</a>
+</header>
+<main>
+<section class="panel" aria-labelledby="developer-heading">
+<h2 id="developer-heading">Developer &amp; distributor</h2>
+<dl>
+<dt>Developer / distributor</dt><dd><strong>Sean Ax</strong></dd>
+<dt>Contact</dt><dd><a href="mailto:axxxlabs@gmail.com">axxxlabs@gmail.com</a></dd>
+<dt>Location</dt><dd>Orange County (OC), California, USA</dd>
+<dt>Application</dt><dd>People Organizer</dd>
+<dt>Version</dt><dd>1.10.11</dd>
+</dl>
+<p class="muted">For project questions, feature requests and bug reports, contact the developer/distributor. The email link opens your email application. No message is sent automatically.</p>
+</section>
+<section>
+<h2>What the application does</h2>
+<p>People Organizer is a standalone, mobile-responsive photo library application designed to run locally, including in Android Termux. Its main tools include:</p>
+<ul>
+<li><strong>People:</strong> organize consented local photos into groups and review assignments.</li>
+<li><strong>Photos and Objects:</strong> browse images, view saved detection regions and filter by recognized object categories.</li>
+<li><strong>Review:</strong> inspect pending group suggestions and manually correct mistakes.</li>
+<li><strong>Training:</strong> prepare and review non-person object or scene datasets, train lightweight classifiers, import compatible ONNX classifiers, evaluate models and export reviewed annotations.</li>
+<li><strong>Diagnostics:</strong> <a href="/failures.html">Failed imports</a>, private error reports and <a href="/logs.html">live logs</a>.</li>
+<li><strong>File management:</strong> manage indexed images, exact duplicates and corrupt-file candidates using recoverable Trash.</li>
+<li><strong>Source research:</strong> save source links and optionally search for provenance of authorized non-person images.</li>
+</ul>
+</section>
+<section>
+<h2>Privacy and local processing</h2>
+<p>The server is intended for private local access with an administrator login. Local recognition and training do not require an external AI service. Optional web image searches and dataset or model downloads may contact external providers only when initiated through their respective workflows. Use authorized images, obtain consent for local biometric processing, and review predictions before relying on them. Keep library and training databases, backups and exported datasets private.</p>
+</section>
+<section>
+<h2>Technology &amp; acknowledgments</h2>
+<p>People Organizer uses Python, SQLite, JavaScript, NumPy, Pillow and OpenCV. Existing model support includes YuNet and SFace for local face grouping, and NanoDet and YOLOX-S for object detection. Optional image-source search uses PicImageSearch.</p>
+<p class="muted">Third-party software, model files and datasets remain subject to their respective upstream licenses and usage terms. This developer/distributor credit does not assert ownership of those components or grant additional rights.</p>
+</section>
+<section>
+<h2>Documentation &amp; support</h2>
+<p><a href="/requirements.html">Requirements, prerequisites and package installation</a></p>
+<p><a href="/training-guide.html">Training Center — complete practical guide</a></p>
+<p>When reporting a problem, include the application version, device/Python version and relevant error message. Remove credentials, private photo paths, and personal data before sharing logs.</p>
+</section>
+<footer>People Organizer 1.10.11 · Sean Ax · <a href="/">Return to application</a> · <a href="#top">Back to top</a></footer>
+</main>
+</body>
+</html>
